@@ -1,0 +1,1 @@
+# C-Users-juris-Desktop-TruequePY_Android_Corregido
